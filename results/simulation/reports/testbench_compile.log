@@ -1,0 +1,211 @@
+# 0
+# Compiling testbench: alu_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:44 on Nov 13,2026
+# vlog -reportprogress 300 alu_tb.v 
+# -- Compiling module alu_tb
+# 
+# Top level modules:
+# 	alu_tb
+# End time: 12:49:44 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: imm_gen_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:45 on Nov 13,2026
+# vlog -reportprogress 300 imm_gen_tb.v 
+# -- Compiling module imm_gen_tb
+# 
+# Top level modules:
+# 	imm_gen_tb
+# End time: 12:49:45 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: register_file_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:45 on Nov 13,2026
+# vlog -reportprogress 300 register_file_tb.v 
+# -- Compiling module register_file_tb
+# 
+# Top level modules:
+# 	register_file_tb
+# End time: 12:49:45 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: top_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:45 on Nov 13,2026
+# vlog -reportprogress 300 top_tb.v 
+# -- Compiling module top_tb
+# 
+# Top level modules:
+# 	top_tb
+# End time: 12:49:45 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: r_type_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:45 on Nov 13,2026
+# vlog -reportprogress 300 r_type_tb.v 
+# -- Compiling module r_type_tb
+# 
+# Top level modules:
+# 	r_type_tb
+# End time: 12:49:45 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: i_type_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:45 on Nov 13,2026
+# vlog -reportprogress 300 i_type_tb.v 
+# -- Compiling module i_type_tb
+# 
+# Top level modules:
+# 	i_type_tb
+# End time: 12:49:45 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: b_type_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:45 on Nov 13,2026
+# vlog -reportprogress 300 b_type_tb.v 
+# -- Compiling module b_type_tb
+# 
+# Top level modules:
+# 	b_type_tb
+# End time: 12:49:45 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: j_u_type.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:46 on Nov 13,2026
+# vlog -reportprogress 300 j_u_type.v 
+# -- Compiling module j_u_type_tb
+# 
+# Top level modules:
+# 	j_u_type_tb
+# End time: 12:49:46 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: jalr_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:46 on Nov 13,2026
+# vlog -reportprogress 300 jalr_tb.v 
+# -- Compiling module jalr_tb
+# 
+# Top level modules:
+# 	jalr_tb
+# End time: 12:49:46 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: load_and_store_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:46 on Nov 13,2026
+# vlog -reportprogress 300 load_and_store_tb.v 
+# -- Compiling module load_store_tb
+# 
+# Top level modules:
+# 	load_store_tb
+# End time: 12:49:46 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: load_extension_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:46 on Nov 13,2026
+# vlog -reportprogress 300 load_extension_tb.v 
+# -- Compiling module load_extension_tb
+# 
+# Top level modules:
+# 	load_extension_tb
+# End time: 12:49:46 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: memory_boundary_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:46 on Nov 13,2026
+# vlog -reportprogress 300 memory_boundary_tb.v 
+# -- Compiling module memory_boundary_tb
+# 
+# Top level modules:
+# 	memory_boundary_tb
+# End time: 12:49:46 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: memory_exception_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:46 on Nov 13,2026
+# vlog -reportprogress 300 memory_exception_tb.v 
+# -- Compiling module memory_exception_tb
+# 
+# Top level modules:
+# 	memory_exception_tb
+# End time: 12:49:46 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: illegal_instruction_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:47 on Nov 13,2026
+# vlog -reportprogress 300 illegal_instruction_tb.v 
+# -- Compiling module illegal_instruction_tb
+# 
+# Top level modules:
+# 	illegal_instruction_tb
+# End time: 12:49:47 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: system_instruction_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:47 on Nov 13,2026
+# vlog -reportprogress 300 system_instruction_tb.v 
+# -- Compiling module system_instruction_tb
+# 
+# Top level modules:
+# 	system_instruction_tb
+# End time: 12:49:47 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: instruction_fetch_exception_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:47 on Nov 13,2026
+# vlog -reportprogress 300 instruction_fetch_exception_tb.v 
+# -- Compiling module instruction_fetch_exception_tb
+# 
+# Top level modules:
+# 	instruction_fetch_exception_tb
+# End time: 12:49:47 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: control_fetch_instruction.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:47 on Nov 13,2026
+# vlog -reportprogress 300 control_fetch_instruction.v 
+# -- Compiling module control_transfer_exception_tb
+# 
+# Top level modules:
+# 	control_transfer_exception_tb
+# End time: 12:49:47 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: fence_instruction_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:47 on Nov 13,2026
+# vlog -reportprogress 300 fence_instruction_tb.v 
+# -- Compiling module fence_instruction_tb
+# 
+# Top level modules:
+# 	fence_instruction_tb
+# End time: 12:49:47 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: slti_sltu_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:47 on Nov 13,2026
+# vlog -reportprogress 300 slti_sltu_tb.v 
+# -- Compiling module slti_sltiu_tb
+# 
+# Top level modules:
+# 	slti_sltiu_tb
+# End time: 12:49:47 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling testbench: hint_instruction_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:47 on Nov 13,2026
+# vlog -reportprogress 300 hint_instruction_tb.v 
+# -- Compiling module hint_instruction_tb
+# 
+# Top level modules:
+# 	hint_instruction_tb
+# End time: 12:49:48 on Nov 13,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Compiling testbench: rv32i_architecture_tb.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:48 on Nov 13,2026
+# vlog -reportprogress 300 rv32i_architecture_tb.v 
+# -- Compiling module rv32i_architecture_tb
+# 
+# Top level modules:
+# 	rv32i_architecture_tb
+# End time: 12:49:48 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

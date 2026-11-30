@@ -1,0 +1,28 @@
+# vsim work.r_type_tb 
+# Start time: 12:51:25 on Nov 13,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading work.r_type_tb(fast)
+# 
+#  --- RV32I R-TYPE INSTRUCTION TEST --- 
+# -------------------------------------------
+# PASS: ADDI x1 | x1 = 0000000a
+# PASS: ADDI x2 | x2 = 00000003
+# PASS: ADDI negative | x10 = fffffff0
+# PASS: ADD | x3 = 0000000d
+# PASS: SUB | x4 = 00000007
+# PASS: SLL | x5 = 00000050
+# PASS: SLT | x6 = 00000001
+# PASS: SLTU | x7 = 00000001
+# PASS: XOR | x8 = 00000009
+# PASS: SRL | x9 = 00000001
+# PASS: SRA | x11 = fffffffe
+# PASS: OR | x12 = 0000000b
+# PASS: AND | x13 = 00000002
+# PASS: No processor trap
+# 
+# -------------------------------------------
+# R-Type Tests Passed
+# ** Note: $finish    : r_type_tb.v(120)
+#    Time: 226 ns  Iteration: 0  Instance: /r_type_tb
+# 1
+# Break at r_type_tb.v line 120

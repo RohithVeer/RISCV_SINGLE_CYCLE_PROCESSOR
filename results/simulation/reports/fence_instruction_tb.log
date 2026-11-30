@@ -1,0 +1,23 @@
+# vsim work.fence_instruction_tb 
+# Start time: 13:02:10 on Nov 13,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading work.fence_instruction_tb(fast)
+# 
+#  --- Fence Instruction Tests ---
+# -----------------------------------
+# PASS: LEGAL FENCE | Trap=0 | Cause=0
+# PASS: FENCE INVALID RD | Trap=1 | Cause=2
+# PASS: FENCE INVALID RS1 | Trap=1 | Cause=2
+# PASS: FENCE INVALID FUNCT3 | Trap=1 | Cause=2
+# PASS: LEGAL FENCE.I | Trap=0 | Cause=0
+# PASS: FENCE.I INVALID IMMEDIATE | Trap=1 | Cause=2
+# PASS: FENCE.I INVALID RD | Trap=1 | Cause=2
+# PASS: FENCE.I INVALID RS1 | Trap=1 | Cause=2
+# 
+# --- FENCE TEST RESULTS ---
+# -------------------------------
+# FFence Tests Passed
+# ** Note: $finish    : fence_instruction_tb.v(111)
+#    Time: 556 ns  Iteration: 0  Instance: /fence_instruction_tb
+# 1
+# Break at fence_instruction_tb.v line 111

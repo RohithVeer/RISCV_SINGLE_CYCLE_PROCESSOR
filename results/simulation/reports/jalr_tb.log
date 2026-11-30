@@ -1,0 +1,26 @@
+# vsim work.jalr_tb 
+# Start time: 12:55:54 on Nov 13,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading work.jalr_tb(fast)
+# 
+#  --- RV32I JALR NORMAL TEST --- 
+#  ------------------------------------
+# PASS: JALR link address | x2 = 00000008
+# PASS: JALR skipped instruction | x3 = 00000000
+# PASS: JALR target execution | x4 = 0000002a
+# PASS: JALR final PC = 00000024
+# PASS: No processor trap
+# 
+#  --- JALR MISALIGNED TARGET TEST --- 
+#  -------------------------------------------
+# PASS: JALR misaligned target | Trap cause = 0
+# PASS: R fault link suppression | x2 = 00000000
+# PASS: PC remains at faulting JALR
+# 
+#  --- JALR TEST RESULTS ---
+#  ------------------------------ 
+# JALR TESTS PASSED
+# ** Note: $finish    : jalr_tb.v(153)
+#    Time: 206 ns  Iteration: 0  Instance: /jalr_tb
+# 1
+# Break at jalr_tb.v line 153

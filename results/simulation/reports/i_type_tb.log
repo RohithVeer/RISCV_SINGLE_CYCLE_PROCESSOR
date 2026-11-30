@@ -1,0 +1,35 @@
+# vsim work.i_type_tb 
+# Start time: 12:51:59 on Nov 13,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading work.i_type_tb(fast)
+# 
+#  --- RV32I I-TYPE INSTRUCTION TES --- 
+# -------------------------------------------
+# PASS: ADDI | x3 = 0000000f
+# PASS: SLTI | x4 = 00000000
+# PASS: SLTIU | x5 = 00000000
+# PASS: XORI | x6 = 00000005
+# PASS: ORI | x7 = 0000000f
+# PASS: ANDI | x8 = 0000000a
+# PASS: SLLI shift 0 | x10 = 0000000a
+# PASS: SLLI shift 1 | x11 = 00000014
+# PASS: SLLI shift 31 | x12 = 00000000
+# PASS: SRLI shift 0 | x13 = 0000000a
+# PASS: SRLI shift 1 | x14 = 00000005
+# PASS: SRLI shift 31 | x15 = 00000000
+# PASS: Negative operand | x16 = fffffff0
+# PASS: SRAI shift 0 | x17 = fffffff0
+# PASS: SRAI shift 1 | x18 = fffffff8
+# PASS: SRAI shift 31 | x19 = ffffffff
+# PASS: ADDI negative imm | x20 = 00000009
+# PASS: XORI negative imm | x21 = fffffff5
+# PASS: ORI negative imm | x22 = ffffffff
+# PASS: ANDI negative imm | x23 = 0000000a
+# PASS: No processor trap
+# 
+# -------------------------------------------
+# I-TYPE TESTS PASSED
+# ** Note: $finish    : i_type_tb.v(149)
+#    Time: 346 ns  Iteration: 0  Instance: /i_type_tb
+# 1
+# Break at i_type_tb.v line 149

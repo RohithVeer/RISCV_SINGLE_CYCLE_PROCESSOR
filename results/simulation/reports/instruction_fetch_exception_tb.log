@@ -1,0 +1,14 @@
+# vsim work.instruction_fetch_exception_tb 
+# Start time: 13:00:39 on Nov 13,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading work.instruction_fetch_exception_tb(fast)
+#  --- INSTRUCTION FETCH EXCEPTION TEST ---
+# PASS: NORMAL FETCH | Trap=0 | Cause=0 | PC=00000000
+# PASS: MISALIGNED FETCH | Trap=1 | Cause=0 | PC=00000002
+# PASS: INSTRUCTION ACCESS FAULT | Trap=1 | Cause=1 | PC=00000400
+#  --- Fetch Exception Test Results ---
+# Instruction Fetch Test Passed
+# ** Note: $finish    : instruction_fetch_exception_tb.v(105)
+#    Time: 117 ns  Iteration: 0  Instance: /instruction_fetch_exception_tb
+# 1
+# Break at instruction_fetch_exception_tb.v line 105

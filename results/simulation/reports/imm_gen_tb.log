@@ -1,0 +1,68 @@
+# vsim work.imm_gen_tb 
+# Start time: 12:50:21 on Nov 13,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading work.imm_gen_tb(fast)
+# 
+# --- I-TYPE TESTS ---
+# PASS: instruction=00000093 immediate=00000000
+# PASS: instruction=00100093 immediate=00000001
+# PASS: instruction=7ff00093 immediate=000007ff
+# PASS: instruction=ffe00093 immediate=fffffffe
+# PASS: instruction=fff00093 immediate=ffffffff
+# PASS: instruction=80000093 immediate=fffff800
+# 
+#  --- S-TYPE TESTS ---
+# PASS: instruction=00002023 immediate=00000000
+# PASS: instruction=000020a3 immediate=00000001
+# PASS: instruction=7e002fa3 immediate=000007ff
+# PASS: instruction=fe002f23 immediate=fffffffe
+# PASS: instruction=fe002fa3 immediate=ffffffff
+# PASS: instruction=80002023 immediate=fffff800
+# 
+#  --- B-TYPE TESTS ---
+# PASS: instruction=00000063 immediate=00000000
+# PASS: instruction=00000163 immediate=00000002
+# PASS: instruction=7e000fe3 immediate=00000ffe
+# PASS: instruction=fe000fe3 immediate=fffffffe
+# PASS: instruction=80000163 immediate=fffff002
+# PASS: instruction=80000063 immediate=fffff000
+# 
+#  ---U-TYPE TESTS ---
+# PASS: instruction=000000b7 immediate=00000000
+# PASS: instruction=123450b7 immediate=12345000
+# PASS: instruction=fffff0b7 immediate=fffff000
+# PASS: instruction=800000b7 immediate=80000000
+# PASS: instruction=7ffff0b7 immediate=7ffff000
+# 
+#  --- J-TYPE TESTS ---
+# PASS: instruction=000000ef immediate=00000000
+# PASS: instruction=002000ef immediate=00000002
+# PASS: instruction=7ffff0ef immediate=000ffffe
+# PASS: instruction=fffff0ef immediate=fffffffe
+# PASS: instruction=800000ef immediate=fff00000
+# PASS: instruction=800800ef immediate=fff80000
+# 
+#  --- AUIPC TEST ---
+# PASS: instruction=abcde097 immediate=abcde000
+# 
+#  --- LOAD TEST ---
+# PASS: instruction=fff02083 immediate=ffffffff
+# 
+#  --- JALR TEST ---
+# PASS: instruction=800000e7 immediate=fffff800
+# 
+#  --- DEFAULT OPCODE TEST ---
+# PASS: instruction=0000007f immediate=00000000
+# 
+# --------------------------------
+#  Immediate Generator Test Results
+# ---------------------------------
+# Total tests : 33
+# Passed      : 33
+# Failed      : 0
+# 
+# Immediate Generator Test Passed
+# ** Note: $finish    : imm_gen_tb.v(167)
+#    Time: 340 ns  Iteration: 0  Instance: /imm_gen_tb
+# 1
+# Break at imm_gen_tb.v line 167

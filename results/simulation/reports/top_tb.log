@@ -1,0 +1,24 @@
+# vsim work.top_tb 
+# Start time: 13:06:08 on Nov 13,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading work.top_tb(fast)
+# 
+#  --- RV32I PROCESSOR TEST RESULTS --- 
+#  ---------------------------------------- 
+# PC        = 00000020
+# x1        = 00000005
+# x2        = 00000007
+# x3        = 0000000c
+# x4        = 0000000c
+# x5        = 00000009
+# Memory[0] = 0c
+# Trap      = 0
+# Trap cause= 00000000
+# 
+# Processor Test Passed
+# ----------------------------------
+# 
+# ** Note: $finish    : top_tb.v(87)
+#    Time: 176 ns  Iteration: 0  Instance: /top_tb
+# 1
+# Break at top_tb.v line 87

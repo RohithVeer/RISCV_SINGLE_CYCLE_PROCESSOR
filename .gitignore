@@ -1,0 +1,13 @@
+# QuestaSim / ModelSim generated files
+work/
+transcript
+vsim.wlf
+*.wlf
+*.vstf
+*.bak
+*.tmp
+modelsim.ini
+
+# Temporary editor files
+*~
+.DS_Store

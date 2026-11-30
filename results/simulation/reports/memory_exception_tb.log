@@ -1,0 +1,35 @@
+# vsim work.memory_exception_tb 
+# Start time: 12:58:28 on Nov 13,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading work.memory_exception_tb(fast)
+# 
+# TEST 1: LOAD ADDRESS MISALIGNED
+# -------------------------------------------
+# PASS: LOAD MISALIGNED | Trap=1 | Cause=4 | PC=00000004
+# PASS: Faulting load did not update x3
+# 
+# TEST 2: LOAD ACCESS FAULT
+# -------------------------------------------
+# PASS: LOAD ACCESS FAULT | Trap=1 | Cause=5 | PC=00000004
+# PASS: Faulting load did not update x3
+# 
+# TEST 3: STORE ADDRESS MISALIGNED
+# -------------------------------------------
+# PASS: STORE MISALIGNED | Trap=1 | Cause=6 | PC=00000008
+# PASS: STORE BLOCKED | Memory[65] = aa
+# PASS: STORE BLOCKED | Memory[66] = bb
+# PASS: STORE BLOCKED | Memory[67] = cc
+# PASS: STORE BLOCKED | Memory[68] = dd
+# 
+# TEST 4: STORE ACCESS FAULT
+# -------------------------------------------
+# PASS: STORE ACCESS FAULT | Trap=1 | Cause=7 | PC=00000008
+# PASS: STORE BLOCKED | Memory[255] = 5a
+# 
+#  --- RV32I MEMORY EXCEPTION TEST RESULTS --- 
+#  --------------------------------------------- 
+# Memory Exception Tests Passed
+# ** Note: $finish    : memory_exception_tb.v(244)
+#    Time: 436 ns  Iteration: 0  Instance: /memory_exception_tb
+# 1
+# Break at memory_exception_tb.v line 244

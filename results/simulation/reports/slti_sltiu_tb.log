@@ -1,0 +1,19 @@
+# vsim work.slti_sltiu_tb 
+# Start time: 13:02:59 on Nov 13,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading work.slti_sltiu_tb(fast)
+# 
+#  --- RV32I SLTI / SLTIU TEST --- 
+#  ------------------------------------ 
+# PASS: ADDI -1 | x1 = ffffffff
+# PASS: SLTI signed comparison | x2 = 00000001
+# PASS: LTIU unsigned comparison | x3 = 00000000
+# PASS: x0 hardwired zero | x0 = 00000000
+# PASS: No processor trap
+# 
+# ----------------------------------------------
+# SLTI / SLTU Tests Passed
+# ** Note: $finish    : slti_sltu_tb.v(92)
+#    Time: 126 ns  Iteration: 0  Instance: /slti_sltiu_tb
+# 1
+# Break at slti_sltu_tb.v line 92

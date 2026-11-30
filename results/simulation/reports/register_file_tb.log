@@ -1,0 +1,95 @@
+# vsim work.register_file_tb 
+# Start time: 12:50:52 on Nov 13,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading work.register_file_tb(fast)
+# 
+#  --- TEST 1: REGISTER FILE RESET ---
+# PASS: Reset x0 = 00000000
+# PASS: Reset x1 = 00000000
+# PASS: Reset x2 = 00000000
+# PASS: Reset x3 = 00000000
+# PASS: Reset x4 = 00000000
+# PASS: Reset x5 = 00000000
+# PASS: Reset x6 = 00000000
+# PASS: Reset x7 = 00000000
+# PASS: Reset x8 = 00000000
+# PASS: Reset x9 = 00000000
+# PASS: Reset x10 = 00000000
+# PASS: Reset x11 = 00000000
+# PASS: Reset x12 = 00000000
+# PASS: Reset x13 = 00000000
+# PASS: Reset x14 = 00000000
+# PASS: Reset x15 = 00000000
+# PASS: Reset x16 = 00000000
+# PASS: Reset x17 = 00000000
+# PASS: Reset x18 = 00000000
+# PASS: Reset x19 = 00000000
+# PASS: Reset x20 = 00000000
+# PASS: Reset x21 = 00000000
+# PASS: Reset x22 = 00000000
+# PASS: Reset x23 = 00000000
+# PASS: Reset x24 = 00000000
+# PASS: Reset x25 = 00000000
+# PASS: Reset x26 = 00000000
+# PASS: Reset x27 = 00000000
+# PASS: Reset x28 = 00000000
+# PASS: Reset x29 = 00000000
+# PASS: Reset x30 = 00000000
+# PASS: Reset x31 = 00000000
+# 
+#  --- TEST 2: x0 ZERO REGISTER ---
+# PASS: x0 write ignored | x0 = 00000000
+# 
+#  --- TEST 3: WRITE x1 TO x31 ---
+# 
+#  --- TEST 4: READ x1 TO x31 ---
+# PASS: Register readback | x1 = a5000001
+# PASS: Register readback | x2 = a5000002
+# PASS: Register readback | x3 = a5000003
+# PASS: Register readback | x4 = a5000004
+# PASS: Register readback | x5 = a5000005
+# PASS: Register readback | x6 = a5000006
+# PASS: Register readback | x7 = a5000007
+# PASS: Register readback | x8 = a5000008
+# PASS: Register readback | x9 = a5000009
+# PASS: Register readback | x10 = a500000a
+# PASS: Register readback | x11 = a500000b
+# PASS: Register readback | x12 = a500000c
+# PASS: Register readback | x13 = a500000d
+# PASS: Register readback | x14 = a500000e
+# PASS: Register readback | x15 = a500000f
+# PASS: Register readback | x16 = a5000010
+# PASS: Register readback | x17 = a5000011
+# PASS: Register readback | x18 = a5000012
+# PASS: Register readback | x19 = a5000013
+# PASS: Register readback | x20 = a5000014
+# PASS: Register readback | x21 = a5000015
+# PASS: Register readback | x22 = a5000016
+# PASS: Register readback | x23 = a5000017
+# PASS: Register readback | x24 = a5000018
+# PASS: Register readback | x25 = a5000019
+# PASS: Register readback | x26 = a500001a
+# PASS: Register readback | x27 = a500001b
+# PASS: Register readback | x28 = a500001c
+# PASS: Register readback | x29 = a500001d
+# PASS: Register readback | x30 = a500001e
+# PASS: Register readback | x31 = a500001f
+# 
+#  --- TEST 5: DUAL READ PORT ---
+# PASS: Read port 1 | x5  = a5000005
+# PASS: Read port 2 | x10 = a500000a
+# 
+#  --- TEST 6: WRITE ENABLE DISABLED ---
+# PASS: Write disabled | x5 = a5000005
+# 
+#  --- TEST 7: RESET AFTER WRITES ---
+# PASS: Reset x1 | x1 = 00000000
+# PASS: Reset x5 | x5 = 00000000
+# PASS: Reset x10 | x10 = 00000000
+# PASS: Reset x31 | x31 = 00000000
+#  --- REGISTER FILE TEST RESULTS ---
+# Register File Test Passed
+# ** Note: $finish    : register_file_tb.v(177)
+#    Time: 420 ns  Iteration: 0  Instance: /register_file_tb
+# 1
+# Break at register_file_tb.v line 177

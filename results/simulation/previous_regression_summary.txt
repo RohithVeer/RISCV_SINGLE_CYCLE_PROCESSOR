@@ -1,0 +1,67 @@
+
+RUNNING: alu_tb
+SIMULATION COMPLETED: alu_tb
+
+RUNNING: imm_gen_tb
+SIMULATION COMPLETED: imm_gen_tb
+
+RUNNING: register_file_tb
+SIMULATION COMPLETED: register_file_tb
+
+RUNNING: r_type_tb
+SIMULATION COMPLETED: r_type_tb
+
+RUNNING: i_type_tb
+SIMULATION COMPLETED: i_type_tb
+
+RUNNING: b_type_tb
+SIMULATION COMPLETED: b_type_tb
+
+RUNNING: j_u_type
+ERROR: j_u_type : No Design Loaded!
+
+RUNNING: jalr_tb
+SIMULATION COMPLETED: jalr_tb
+
+RUNNING: load_and_store_tb
+ERROR: load_and_store_tb : No Design Loaded!
+
+RUNNING: load_extension_tb
+SIMULATION COMPLETED: load_extension_tb
+
+RUNNING: memory_boundary_tb
+SIMULATION COMPLETED: memory_boundary_tb
+
+RUNNING: memory_exception_tb
+SIMULATION COMPLETED: memory_exception_tb
+
+RUNNING: illegal_instruction_tb
+SIMULATION COMPLETED: illegal_instruction_tb
+
+RUNNING: system_instruction_tb
+SIMULATION COMPLETED: system_instruction_tb
+
+RUNNING: instruction_fetch_exception_tb
+SIMULATION COMPLETED: instruction_fetch_exception_tb
+
+RUNNING: control_transfer_exception_tb
+SIMULATION COMPLETED: control_transfer_exception_tb
+
+RUNNING: fence_instruction_tb
+SIMULATION COMPLETED: fence_instruction_tb
+
+RUNNING: top_tb
+SIMULATION COMPLETED: top_tb
+
+RUNNING: slti_sltu_tb
+ERROR: slti_sltu_tb : No Design Loaded!
+
+RUNNING: hint_instruction_tb
+SIMULATION COMPLETED: hint_instruction_tb
+
+RUNNING: rv32i_architecture_tb
+SIMULATION COMPLETED: rv32i_architecture_tb
+
+TOTAL: 21
+COMPLETED: 18
+ERRORS: 3

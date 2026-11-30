@@ -1,0 +1,267 @@
+WindowType FullviewSchematic /top
+DesignChecksum \]IC5R<gSOgG>2QWJGHBES3
+RoutedNets {}
+RoutedInst {}
+WindowPreferences {showhierarchy 1 showacttime -1 inoutlocation 1 selequivnets 0 hidebuffers 0 hidecells 1 hideinverters 0 selectenv 1 autowave 1 lognets 1 popupenabled 1 mouseoverenabled 1 showdunames 0 showinstnames 1 shownetnames 0 shownetnamestyle corner shownetstate 0 showpinnames 1 showripindices 1 showvalues 1 verticaltext 1 netxFollowsControlLogic 0 netxMaxGates 1024 netxMaxLevels 32 use_code_preview 1 time0_warning 1 depth_warning 1 add_error_warning 1 diverge_warning 1}
+EndOfStateInfo
+# File saved with Nlview version 6.6.36_0 (04/08/25-18:45:38 bk=1.779)
+#
+property -reset
+property autobundle 20
+property boxcolor0 #00ffff
+property boxcolor1 #999999
+property boxinstcolor #ffffff
+property boxpincolor #00ffff
+property buscolor #ffff00
+property closeenough 3
+property enablebufferchaincollapsing 1
+property enablescrollrect 1
+property evaluateattrvalue 1
+property extractsequentiallogic 2
+property gatepinname 1
+property incrementmode 2
+property inferbundlename 1
+property instattrmax 50
+property objecthighlight3 #008000
+property objecthighlight4 #ff00ff
+property objecthighlight5 #ffd700
+property objecthighlight6 #0000ff
+property objecthighlight9 #fa8072
+property outboxcolor1 #a52a2a
+property outboxcolor2 #000000
+property outboxcolor4 #000000
+property outfblevel 10
+property picksubnet 1
+property pinattrmax 50
+property pinorder 1
+property questalayoutimprovement 1
+property recursivecallerrorlen 10
+property searchvisibleobjects 1
+property selectbycolor9 1
+property showcellname 0
+property showmarks 1
+property shownetattr 4
+property showripindex 3
+property timelimit 50
+
+module new v {} -nosplit
+load symbol work.instruction_memory(fast) v HIERGEN portBus address input.left 32 {address[0]} {address[1]} {address[2]} {address[3]} {address[4]} {address[5]} {address[6]} {address[7]} {address[8]} {address[9]} {address[10]} {address[11]} {address[12]} {address[13]} {address[14]} {address[15]} {address[16]} {address[17]} {address[18]} {address[19]} {address[20]} {address[21]} {address[22]} {address[23]} {address[24]} {address[25]} {address[26]} {address[27]} {address[28]} {address[29]} {address[30]} {address[31]} portBus instruction output.right 32 {instruction[0]} {instruction[1]} {instruction[2]} {instruction[3]} {instruction[4]} {instruction[5]} {instruction[6]} {instruction[7]} {instruction[8]} {instruction[9]} {instruction[10]} {instruction[11]} {instruction[12]} {instruction[13]} {instruction[14]} {instruction[15]} {instruction[16]} {instruction[17]} {instruction[18]} {instruction[19]} {instruction[20]} {instruction[21]} {instruction[22]} {instruction[23]} {instruction[24]} {instruction[25]} {instruction[26]} {instruction[27]} {instruction[28]} {instruction[29]} {instruction[30]} {instruction[31]} port misaligned_fault output.right port access_fault output.right boxcolor 1
+load symbol work.data_path(fast) v HIERGEN port clk input.left port reset input.left portBus instruction input.left 32 {instruction[0]} {instruction[1]} {instruction[2]} {instruction[3]} {instruction[4]} {instruction[5]} {instruction[6]} {instruction[7]} {instruction[8]} {instruction[9]} {instruction[10]} {instruction[11]} {instruction[12]} {instruction[13]} {instruction[14]} {instruction[15]} {instruction[16]} {instruction[17]} {instruction[18]} {instruction[19]} {instruction[20]} {instruction[21]} {instruction[22]} {instruction[23]} {instruction[24]} {instruction[25]} {instruction[26]} {instruction[27]} {instruction[28]} {instruction[29]} {instruction[30]} {instruction[31]} port instruction_misaligned input.left port instruction_access_fault input.left portBus memory_read_data input.left 32 {memory_read_data[0]} {memory_read_data[1]} {memory_read_data[2]} {memory_read_data[3]} {memory_read_data[4]} {memory_read_data[5]} {memory_read_data[6]} {memory_read_data[7]} {memory_read_data[8]} {memory_read_data[9]} {memory_read_data[10]} {memory_read_data[11]} {memory_read_data[12]} {memory_read_data[13]} {memory_read_data[14]} {memory_read_data[15]} {memory_read_data[16]} {memory_read_data[17]} {memory_read_data[18]} {memory_read_data[19]} {memory_read_data[20]} {memory_read_data[21]} {memory_read_data[22]} {memory_read_data[23]} {memory_read_data[24]} {memory_read_data[25]} {memory_read_data[26]} {memory_read_data[27]} {memory_read_data[28]} {memory_read_data[29]} {memory_read_data[30]} {memory_read_data[31]} port memory_misaligned input.left port memory_access_fault input.left portBus pc output.right 32 {pc[0]} {pc[1]} {pc[2]} {pc[3]} {pc[4]} {pc[5]} {pc[6]} {pc[7]} {pc[8]} {pc[9]} {pc[10]} {pc[11]} {pc[12]} {pc[13]} {pc[14]} {pc[15]} {pc[16]} {pc[17]} {pc[18]} {pc[19]} {pc[20]} {pc[21]} {pc[22]} {pc[23]} {pc[24]} {pc[25]} {pc[26]} {pc[27]} {pc[28]} {pc[29]} {pc[30]} {pc[31]} port memory_read output.right port memory_write output.right portBus memory_address output.right 32 {memory_address[0]} {memory_address[1]} {memory_address[2]} {memory_address[3]} {memory_address[4]} {memory_address[5]} {memory_address[6]} {memory_address[7]} {memory_address[8]} {memory_address[9]} {memory_address[10]} {memory_address[11]} {memory_address[12]} {memory_address[13]} {memory_address[14]} {memory_address[15]} {memory_address[16]} {memory_address[17]} {memory_address[18]} {memory_address[19]} {memory_address[20]} {memory_address[21]} {memory_address[22]} {memory_address[23]} {memory_address[24]} {memory_address[25]} {memory_address[26]} {memory_address[27]} {memory_address[28]} {memory_address[29]} {memory_address[30]} {memory_address[31]} portBus memory_write_data output.right 32 {memory_write_data[0]} {memory_write_data[1]} {memory_write_data[2]} {memory_write_data[3]} {memory_write_data[4]} {memory_write_data[5]} {memory_write_data[6]} {memory_write_data[7]} {memory_write_data[8]} {memory_write_data[9]} {memory_write_data[10]} {memory_write_data[11]} {memory_write_data[12]} {memory_write_data[13]} {memory_write_data[14]} {memory_write_data[15]} {memory_write_data[16]} {memory_write_data[17]} {memory_write_data[18]} {memory_write_data[19]} {memory_write_data[20]} {memory_write_data[21]} {memory_write_data[22]} {memory_write_data[23]} {memory_write_data[24]} {memory_write_data[25]} {memory_write_data[26]} {memory_write_data[27]} {memory_write_data[28]} {memory_write_data[29]} {memory_write_data[30]} {memory_write_data[31]} portBus memory_funct3 output.right 3 {memory_funct3[0]} {memory_funct3[1]} {memory_funct3[2]} port trap output.right portBus trap_cause output.right 32 {trap_cause[0]} {trap_cause[1]} {trap_cause[2]} {trap_cause[3]} {trap_cause[4]} {trap_cause[5]} {trap_cause[6]} {trap_cause[7]} {trap_cause[8]} {trap_cause[9]} {trap_cause[10]} {trap_cause[11]} {trap_cause[12]} {trap_cause[13]} {trap_cause[14]} {trap_cause[15]} {trap_cause[16]} {trap_cause[17]} {trap_cause[18]} {trap_cause[19]} {trap_cause[20]} {trap_cause[21]} {trap_cause[22]} {trap_cause[23]} {trap_cause[24]} {trap_cause[25]} {trap_cause[26]} {trap_cause[27]} {trap_cause[28]} {trap_cause[29]} {trap_cause[30]} {trap_cause[31]} boxcolor 1
+load symbol work.data_memory(fast) v HIERGEN port clk input.left port mem_read input.left port mem_write input.left portBus address input.left 32 {address[0]} {address[1]} {address[2]} {address[3]} {address[4]} {address[5]} {address[6]} {address[7]} {address[8]} {address[9]} {address[10]} {address[11]} {address[12]} {address[13]} {address[14]} {address[15]} {address[16]} {address[17]} {address[18]} {address[19]} {address[20]} {address[21]} {address[22]} {address[23]} {address[24]} {address[25]} {address[26]} {address[27]} {address[28]} {address[29]} {address[30]} {address[31]} portBus write_data input.left 32 {write_data[0]} {write_data[1]} {write_data[2]} {write_data[3]} {write_data[4]} {write_data[5]} {write_data[6]} {write_data[7]} {write_data[8]} {write_data[9]} {write_data[10]} {write_data[11]} {write_data[12]} {write_data[13]} {write_data[14]} {write_data[15]} {write_data[16]} {write_data[17]} {write_data[18]} {write_data[19]} {write_data[20]} {write_data[21]} {write_data[22]} {write_data[23]} {write_data[24]} {write_data[25]} {write_data[26]} {write_data[27]} {write_data[28]} {write_data[29]} {write_data[30]} {write_data[31]} portBus funct3 input.left 3 {funct3[0]} {funct3[1]} {funct3[2]} portBus read_data output.right 32 {read_data[0]} {read_data[1]} {read_data[2]} {read_data[3]} {read_data[4]} {read_data[5]} {read_data[6]} {read_data[7]} {read_data[8]} {read_data[9]} {read_data[10]} {read_data[11]} {read_data[12]} {read_data[13]} {read_data[14]} {read_data[15]} {read_data[16]} {read_data[17]} {read_data[18]} {read_data[19]} {read_data[20]} {read_data[21]} {read_data[22]} {read_data[23]} {read_data[24]} {read_data[25]} {read_data[26]} {read_data[27]} {read_data[28]} {read_data[29]} {read_data[30]} {read_data[31]} port misaligned_fault output.right port access_fault output.right boxcolor 1
+load port /top/reset input -pg 1
+load port /top/debug_trap output -pg 1
+load port /top/clk input -pg 1
+load portBus /top/debug_pc output 32 {debug_pc[0]} {debug_pc[1]} {debug_pc[2]} {debug_pc[3]} {debug_pc[4]} {debug_pc[5]} {debug_pc[6]} {debug_pc[7]} {debug_pc[8]} {debug_pc[9]} {debug_pc[10]} {debug_pc[11]} {debug_pc[12]} {debug_pc[13]} {debug_pc[14]} {debug_pc[15]} {debug_pc[16]} {debug_pc[17]} {debug_pc[18]} {debug_pc[19]} {debug_pc[20]} {debug_pc[21]} {debug_pc[22]} {debug_pc[23]} {debug_pc[24]} {debug_pc[25]} {debug_pc[26]} {debug_pc[27]} {debug_pc[28]} {debug_pc[29]} {debug_pc[30]} {debug_pc[31]} -pg 1
+load portBus /top/debug_trap_cause output 32 {debug_trap_cause[0]} {debug_trap_cause[1]} {debug_trap_cause[2]} {debug_trap_cause[3]} {debug_trap_cause[4]} {debug_trap_cause[5]} {debug_trap_cause[6]} {debug_trap_cause[7]} {debug_trap_cause[8]} {debug_trap_cause[9]} {debug_trap_cause[10]} {debug_trap_cause[11]} {debug_trap_cause[12]} {debug_trap_cause[13]} {debug_trap_cause[14]} {debug_trap_cause[15]} {debug_trap_cause[16]} {debug_trap_cause[17]} {debug_trap_cause[18]} {debug_trap_cause[19]} {debug_trap_cause[20]} {debug_trap_cause[21]} {debug_trap_cause[22]} {debug_trap_cause[23]} {debug_trap_cause[24]} {debug_trap_cause[25]} {debug_trap_cause[26]} {debug_trap_cause[27]} {debug_trap_cause[28]} {debug_trap_cause[29]} {debug_trap_cause[30]} {debug_trap_cause[31]} -pg 1
+load inst /top/processor work.data_path(fast) v -fold -attr acc +acc=<full> -attr @name processor -attr @cell work.data_path(fast) -attr @style dashed -attr @fillcolor #000084 -x 882 -y 280 -pg 1
+load inst /top/instruction_memory_inst work.instruction_memory(fast) v -fold -attr acc +acc=<full> -attr @name instruction_memory_inst -attr @cell work.instruction_memory(fast) -attr @style dashed -attr @fillcolor #000084 -x 330 -y 80 -pg 1
+load inst /top/data_memory_inst work.data_memory(fast) v -fold -attr acc +acc=<full> -attr @name data_memory_inst -attr @cell work.data_memory(fast) -attr @style dashed -attr @fillcolor #000084 -x 330 -y 330 -pg 1
+load net {/top/memory_address[27]} -attr @name {memory_address[27]} -attr @simnet 97 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[27]} -pin /top/processor {memory_address[27]}
+load net {/top/instruction[14]} -attr @name {instruction[14]} -attr @simnet 47 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[14]} -pin /top/processor {instruction[14]}
+load net {/top/instruction[6]} -attr @name {instruction[6]} -attr @simnet 39 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[6]} -pin /top/processor {instruction[6]}
+load net {/top/memory_read_data[1]} -attr @name {memory_read_data[1]} -attr @simnet 138 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[1]} -pin /top/processor {memory_read_data[1]}
+load net {/top/debug_trap_cause[26]} -attr @name {debug_trap_cause[26]} -attr @simnet 199 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[26]} -pin /top/processor {trap_cause[26]}
+load net {/top/memory_address[31]} -attr @name {memory_address[31]} -attr @simnet 101 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[31]} -pin /top/processor {memory_address[31]}
+load net {/top/memory_read_data[29]} -attr @name {memory_read_data[29]} -attr @simnet 166 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[29]} -pin /top/processor {memory_read_data[29]}
+load net {/top/memory_write_data[7]} -attr @name {memory_write_data[7]} -attr @simnet 109 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[7]} -pin /top/processor {memory_write_data[7]}
+load net {/top/debug_trap_cause[30]} -attr @name {debug_trap_cause[30]} -attr @simnet 203 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[30]} -pin /top/processor {trap_cause[30]}
+load net {/top/memory_write_data[13]} -attr @name {memory_write_data[13]} -attr @simnet 115 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[13]} -pin /top/processor {memory_write_data[13]}
+load net {/top/debug_pc[19]} -attr @name {debug_pc[19]} -attr @simnet 20 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[19]} -pin /top/instruction_memory_inst {address[19]} -pin /top/processor {pc[19]}
+load net {/top/instruction[28]} -attr @name {instruction[28]} -attr @simnet 61 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[28]} -pin /top/processor {instruction[28]}
+load net {/top/debug_trap_cause[9]} -attr @name {debug_trap_cause[9]} -attr @simnet 182 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[9]} -pin /top/processor {trap_cause[9]}
+load net {/top/memory_address[3]} -attr @name {memory_address[3]} -attr @simnet 73 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[3]} -pin /top/processor {memory_address[3]}
+load net {/top/debug_pc[23]} -attr @name {debug_pc[23]} -attr @simnet 24 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[23]} -pin /top/instruction_memory_inst {address[23]} -pin /top/processor {pc[23]}
+load net {/top/memory_address[14]} -attr @name {memory_address[14]} -attr @simnet 84 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[14]} -pin /top/processor {memory_address[14]}
+load net /top/memory_access_fault -attr @name memory_access_fault -attr @simnet 170 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst access_fault -pin /top/processor memory_access_fault
+load net {/top/memory_write_data[27]} -attr @name {memory_write_data[27]} -attr @simnet 129 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[27]} -pin /top/processor {memory_write_data[27]}
+load net {/top/debug_trap_cause[13]} -attr @name {debug_trap_cause[13]} -attr @simnet 186 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[13]} -pin /top/processor {trap_cause[13]}
+load net {/top/memory_read_data[16]} -attr @name {memory_read_data[16]} -attr @simnet 153 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[16]} -pin /top/processor {memory_read_data[16]}
+load net {/top/memory_write_data[31]} -attr @name {memory_write_data[31]} -attr @simnet 133 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[31]} -pin /top/processor {memory_write_data[31]}
+load net {/top/debug_pc[8]} -attr @name {debug_pc[8]} -attr @simnet 9 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[8]} -pin /top/instruction_memory_inst {address[8]} -pin /top/processor {pc[8]}
+load net {/top/memory_address[28]} -attr @name {memory_address[28]} -attr @simnet 98 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[28]} -pin /top/processor {memory_address[28]}
+load net {/top/instruction[15]} -attr @name {instruction[15]} -attr @simnet 48 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[15]} -pin /top/processor {instruction[15]}
+load net {/top/instruction[7]} -attr @name {instruction[7]} -attr @simnet 40 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[7]} -pin /top/processor {instruction[7]}
+load net {/top/memory_read_data[20]} -attr @name {memory_read_data[20]} -attr @simnet 157 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[20]} -pin /top/processor {memory_read_data[20]}
+load net {/top/memory_read_data[2]} -attr @name {memory_read_data[2]} -attr @simnet 139 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[2]} -pin /top/processor {memory_read_data[2]}
+load net {/top/debug_trap_cause[27]} -attr @name {debug_trap_cause[27]} -attr @simnet 200 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[27]} -pin /top/processor {trap_cause[27]}
+load net {/top/debug_pc[10]} -attr @name {debug_pc[10]} -attr @simnet 11 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[10]} -pin /top/instruction_memory_inst {address[10]} -pin /top/processor {pc[10]}
+load net {/top/debug_trap_cause[0]} -attr @name {debug_trap_cause[0]} -attr @simnet 173 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[0]} -pin /top/processor {trap_cause[0]}
+load net {/top/memory_write_data[8]} -attr @name {memory_write_data[8]} -attr @simnet 110 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[8]} -pin /top/processor {memory_write_data[8]}
+load net {/top/debug_trap_cause[31]} -attr @name {debug_trap_cause[31]} -attr @simnet 204 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[31]} -pin /top/processor {trap_cause[31]}
+load net {/top/memory_write_data[14]} -attr @name {memory_write_data[14]} -attr @simnet 116 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[14]} -pin /top/processor {memory_write_data[14]}
+load net {/top/instruction[29]} -attr @name {instruction[29]} -attr @simnet 62 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[29]} -pin /top/processor {instruction[29]}
+load net {/top/memory_address[4]} -attr @name {memory_address[4]} -attr @simnet 74 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[4]} -pin /top/processor {memory_address[4]}
+load net {/top/debug_pc[24]} -attr @name {debug_pc[24]} -attr @simnet 25 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[24]} -pin /top/instruction_memory_inst {address[24]} -pin /top/processor {pc[24]}
+load net {/top/memory_address[15]} -attr @name {memory_address[15]} -attr @simnet 85 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[15]} -pin /top/processor {memory_address[15]}
+load net {/top/memory_write_data[28]} -attr @name {memory_write_data[28]} -attr @simnet 130 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[28]} -pin /top/processor {memory_write_data[28]}
+load net {/top/debug_trap_cause[14]} -attr @name {debug_trap_cause[14]} -attr @simnet 187 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[14]} -pin /top/processor {trap_cause[14]}
+load net {/top/memory_read_data[17]} -attr @name {memory_read_data[17]} -attr @simnet 154 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[17]} -pin /top/processor {memory_read_data[17]}
+load net {/top/debug_pc[9]} -attr @name {debug_pc[9]} -attr @simnet 10 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[9]} -pin /top/instruction_memory_inst {address[9]} -pin /top/processor {pc[9]}
+load net /top/reset -attr @name reset -attr @simnet 171 -attr @attrvalue 1'hz -attr @attr 1'hz -pin /top/processor reset -port /top/reset
+load net {/top/memory_address[29]} -attr @name {memory_address[29]} -attr @simnet 99 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[29]} -pin /top/processor {memory_address[29]}
+load net {/top/instruction[16]} -attr @name {instruction[16]} -attr @simnet 49 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[16]} -pin /top/processor {instruction[16]}
+load net {/top/instruction[8]} -attr @name {instruction[8]} -attr @simnet 41 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[8]} -pin /top/processor {instruction[8]}
+load net {/top/memory_read_data[21]} -attr @name {memory_read_data[21]} -attr @simnet 158 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[21]} -pin /top/processor {memory_read_data[21]}
+load net {/top/memory_read_data[3]} -attr @name {memory_read_data[3]} -attr @simnet 140 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[3]} -pin /top/processor {memory_read_data[3]}
+load net /top/instruction_misaligned -attr @name instruction_misaligned -attr @simnet 65 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst misaligned_fault -pin /top/processor instruction_misaligned
+load net {/top/debug_trap_cause[28]} -attr @name {debug_trap_cause[28]} -attr @simnet 201 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[28]} -pin /top/processor {trap_cause[28]}
+load net {/top/debug_pc[11]} -attr @name {debug_pc[11]} -attr @simnet 12 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[11]} -pin /top/instruction_memory_inst {address[11]} -pin /top/processor {pc[11]}
+load net {/top/instruction[20]} -attr @name {instruction[20]} -attr @simnet 53 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[20]} -pin /top/processor {instruction[20]}
+load net {/top/debug_trap_cause[1]} -attr @name {debug_trap_cause[1]} -attr @simnet 174 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[1]} -pin /top/processor {trap_cause[1]}
+load net {/top/memory_write_data[9]} -attr @name {memory_write_data[9]} -attr @simnet 111 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[9]} -pin /top/processor {memory_write_data[9]}
+load net {/top/memory_write_data[15]} -attr @name {memory_write_data[15]} -attr @simnet 117 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[15]} -pin /top/processor {memory_write_data[15]}
+load net {/top/memory_address[5]} -attr @name {memory_address[5]} -attr @simnet 75 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[5]} -pin /top/processor {memory_address[5]}
+load net {/top/debug_pc[25]} -attr @name {debug_pc[25]} -attr @simnet 26 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[25]} -pin /top/instruction_memory_inst {address[25]} -pin /top/processor {pc[25]}
+load net {/top/memory_address[16]} -attr @name {memory_address[16]} -attr @simnet 86 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[16]} -pin /top/processor {memory_address[16]}
+load net {/top/memory_write_data[29]} -attr @name {memory_write_data[29]} -attr @simnet 131 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[29]} -pin /top/processor {memory_write_data[29]}
+load net {/top/debug_pc[0]} -attr @name {debug_pc[0]} -attr @simnet 1 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[0]} -pin /top/instruction_memory_inst {address[0]} -pin /top/processor {pc[0]}
+load net {/top/debug_trap_cause[15]} -attr @name {debug_trap_cause[15]} -attr @simnet 188 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[15]} -pin /top/processor {trap_cause[15]}
+load net {/top/memory_address[20]} -attr @name {memory_address[20]} -attr @simnet 90 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[20]} -pin /top/processor {memory_address[20]}
+load net {/top/memory_read_data[18]} -attr @name {memory_read_data[18]} -attr @simnet 155 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[18]} -pin /top/processor {memory_read_data[18]}
+load net {/top/instruction[17]} -attr @name {instruction[17]} -attr @simnet 50 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[17]} -pin /top/processor {instruction[17]}
+load net {/top/instruction[9]} -attr @name {instruction[9]} -attr @simnet 42 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[9]} -pin /top/processor {instruction[9]}
+load net {/top/memory_read_data[22]} -attr @name {memory_read_data[22]} -attr @simnet 159 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[22]} -pin /top/processor {memory_read_data[22]}
+load net {/top/memory_read_data[4]} -attr @name {memory_read_data[4]} -attr @simnet 141 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[4]} -pin /top/processor {memory_read_data[4]}
+load net {/top/memory_funct3[0]} -attr @name {memory_funct3[0]} -attr @simnet 134 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {funct3[0]} -pin /top/processor {memory_funct3[0]}
+load net {/top/memory_write_data[0]} -attr @name {memory_write_data[0]} -attr @simnet 102 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[0]} -pin /top/processor {memory_write_data[0]}
+load net {/top/debug_trap_cause[29]} -attr @name {debug_trap_cause[29]} -attr @simnet 202 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[29]} -pin /top/processor {trap_cause[29]}
+load net {/top/debug_pc[12]} -attr @name {debug_pc[12]} -attr @simnet 13 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[12]} -pin /top/instruction_memory_inst {address[12]} -pin /top/processor {pc[12]}
+load net {/top/instruction[21]} -attr @name {instruction[21]} -attr @simnet 54 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[21]} -pin /top/processor {instruction[21]}
+load net {/top/debug_trap_cause[2]} -attr @name {debug_trap_cause[2]} -attr @simnet 175 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[2]} -pin /top/processor {trap_cause[2]}
+load net {/top/memory_write_data[16]} -attr @name {memory_write_data[16]} -attr @simnet 118 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[16]} -pin /top/processor {memory_write_data[16]}
+load net /top/memory_write -attr @name memory_write -attr @simnet 69 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst mem_write -pin /top/processor memory_write
+load net {/top/memory_write_data[20]} -attr @name {memory_write_data[20]} -attr @simnet 122 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[20]} -pin /top/processor {memory_write_data[20]}
+load net {/top/memory_address[6]} -attr @name {memory_address[6]} -attr @simnet 76 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[6]} -pin /top/processor {memory_address[6]}
+load net {/top/debug_pc[26]} -attr @name {debug_pc[26]} -attr @simnet 27 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[26]} -pin /top/instruction_memory_inst {address[26]} -pin /top/processor {pc[26]}
+load net {/top/memory_address[17]} -attr @name {memory_address[17]} -attr @simnet 87 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[17]} -pin /top/processor {memory_address[17]}
+load net {/top/debug_pc[30]} -attr @name {debug_pc[30]} -attr @simnet 31 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[30]} -pin /top/instruction_memory_inst {address[30]} -pin /top/processor {pc[30]}
+load net {/top/debug_pc[1]} -attr @name {debug_pc[1]} -attr @simnet 2 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[1]} -pin /top/instruction_memory_inst {address[1]} -pin /top/processor {pc[1]}
+load net {/top/debug_trap_cause[16]} -attr @name {debug_trap_cause[16]} -attr @simnet 189 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[16]} -pin /top/processor {trap_cause[16]}
+load net {/top/memory_address[21]} -attr @name {memory_address[21]} -attr @simnet 91 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[21]} -pin /top/processor {memory_address[21]}
+load net {/top/instruction[0]} -attr @name {instruction[0]} -attr @simnet 33 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[0]} -pin /top/processor {instruction[0]}
+load net {/top/memory_read_data[19]} -attr @name {memory_read_data[19]} -attr @simnet 156 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[19]} -pin /top/processor {memory_read_data[19]}
+load net {/top/debug_trap_cause[20]} -attr @name {debug_trap_cause[20]} -attr @simnet 193 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[20]} -pin /top/processor {trap_cause[20]}
+load net {/top/instruction[18]} -attr @name {instruction[18]} -attr @simnet 51 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[18]} -pin /top/processor {instruction[18]}
+load net {/top/memory_read_data[23]} -attr @name {memory_read_data[23]} -attr @simnet 160 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[23]} -pin /top/processor {memory_read_data[23]}
+load net {/top/memory_read_data[5]} -attr @name {memory_read_data[5]} -attr @simnet 142 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[5]} -pin /top/processor {memory_read_data[5]}
+load net {/top/memory_funct3[1]} -attr @name {memory_funct3[1]} -attr @simnet 135 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {funct3[1]} -pin /top/processor {memory_funct3[1]}
+load net {/top/memory_write_data[1]} -attr @name {memory_write_data[1]} -attr @simnet 103 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[1]} -pin /top/processor {memory_write_data[1]}
+load net {/top/debug_pc[13]} -attr @name {debug_pc[13]} -attr @simnet 14 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[13]} -pin /top/instruction_memory_inst {address[13]} -pin /top/processor {pc[13]}
+load net {/top/instruction[22]} -attr @name {instruction[22]} -attr @simnet 55 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[22]} -pin /top/processor {instruction[22]}
+load net {/top/debug_trap_cause[3]} -attr @name {debug_trap_cause[3]} -attr @simnet 176 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[3]} -pin /top/processor {trap_cause[3]}
+load net {/top/memory_write_data[17]} -attr @name {memory_write_data[17]} -attr @simnet 119 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[17]} -pin /top/processor {memory_write_data[17]}
+load net {/top/memory_write_data[21]} -attr @name {memory_write_data[21]} -attr @simnet 123 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[21]} -pin /top/processor {memory_write_data[21]}
+load net {/top/memory_address[7]} -attr @name {memory_address[7]} -attr @simnet 77 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[7]} -pin /top/processor {memory_address[7]}
+load net {/top/debug_pc[27]} -attr @name {debug_pc[27]} -attr @simnet 28 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[27]} -pin /top/instruction_memory_inst {address[27]} -pin /top/processor {pc[27]}
+load net {/top/memory_address[18]} -attr @name {memory_address[18]} -attr @simnet 88 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[18]} -pin /top/processor {memory_address[18]}
+load net {/top/memory_read_data[10]} -attr @name {memory_read_data[10]} -attr @simnet 147 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[10]} -pin /top/processor {memory_read_data[10]}
+load net {/top/debug_pc[31]} -attr @name {debug_pc[31]} -attr @simnet 32 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[31]} -pin /top/instruction_memory_inst {address[31]} -pin /top/processor {pc[31]}
+load net {/top/debug_pc[2]} -attr @name {debug_pc[2]} -attr @simnet 3 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[2]} -pin /top/instruction_memory_inst {address[2]} -pin /top/processor {pc[2]}
+load net {/top/debug_trap_cause[17]} -attr @name {debug_trap_cause[17]} -attr @simnet 190 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[17]} -pin /top/processor {trap_cause[17]}
+load net {/top/memory_address[22]} -attr @name {memory_address[22]} -attr @simnet 92 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[22]} -pin /top/processor {memory_address[22]}
+load net {/top/instruction[1]} -attr @name {instruction[1]} -attr @simnet 34 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[1]} -pin /top/processor {instruction[1]}
+load net {/top/debug_trap_cause[21]} -attr @name {debug_trap_cause[21]} -attr @simnet 194 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[21]} -pin /top/processor {trap_cause[21]}
+load net /top/clk -attr @name clk -attr @simnet 67 -attr @attrvalue 1'hz -attr @attr 1'hz -port /top/clk -pin /top/data_memory_inst clk -pin /top/processor clk
+load net {/top/instruction[19]} -attr @name {instruction[19]} -attr @simnet 52 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[19]} -pin /top/processor {instruction[19]}
+load net {/top/memory_read_data[24]} -attr @name {memory_read_data[24]} -attr @simnet 161 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[24]} -pin /top/processor {memory_read_data[24]}
+load net {/top/memory_read_data[6]} -attr @name {memory_read_data[6]} -attr @simnet 143 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[6]} -pin /top/processor {memory_read_data[6]}
+load net {/top/memory_funct3[2]} -attr @name {memory_funct3[2]} -attr @simnet 136 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {funct3[2]} -pin /top/processor {memory_funct3[2]}
+load net {/top/memory_write_data[2]} -attr @name {memory_write_data[2]} -attr @simnet 104 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[2]} -pin /top/processor {memory_write_data[2]}
+load net {/top/debug_pc[14]} -attr @name {debug_pc[14]} -attr @simnet 15 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[14]} -pin /top/instruction_memory_inst {address[14]} -pin /top/processor {pc[14]}
+load net {/top/instruction[23]} -attr @name {instruction[23]} -attr @simnet 56 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[23]} -pin /top/processor {instruction[23]}
+load net {/top/debug_trap_cause[4]} -attr @name {debug_trap_cause[4]} -attr @simnet 177 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[4]} -pin /top/processor {trap_cause[4]}
+load net {/top/memory_write_data[18]} -attr @name {memory_write_data[18]} -attr @simnet 120 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[18]} -pin /top/processor {memory_write_data[18]}
+load net /top/instruction_access_fault -attr @name instruction_access_fault -attr @simnet 66 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst access_fault -pin /top/processor instruction_access_fault
+load net {/top/memory_write_data[22]} -attr @name {memory_write_data[22]} -attr @simnet 124 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[22]} -pin /top/processor {memory_write_data[22]}
+load net {/top/memory_address[8]} -attr @name {memory_address[8]} -attr @simnet 78 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[8]} -pin /top/processor {memory_address[8]}
+load net {/top/debug_pc[28]} -attr @name {debug_pc[28]} -attr @simnet 29 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[28]} -pin /top/instruction_memory_inst {address[28]} -pin /top/processor {pc[28]}
+load net {/top/memory_address[19]} -attr @name {memory_address[19]} -attr @simnet 89 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[19]} -pin /top/processor {memory_address[19]}
+load net {/top/memory_read_data[11]} -attr @name {memory_read_data[11]} -attr @simnet 148 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[11]} -pin /top/processor {memory_read_data[11]}
+load net {/top/debug_pc[3]} -attr @name {debug_pc[3]} -attr @simnet 4 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[3]} -pin /top/instruction_memory_inst {address[3]} -pin /top/processor {pc[3]}
+load net {/top/debug_trap_cause[18]} -attr @name {debug_trap_cause[18]} -attr @simnet 191 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[18]} -pin /top/processor {trap_cause[18]}
+load net {/top/memory_address[23]} -attr @name {memory_address[23]} -attr @simnet 93 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[23]} -pin /top/processor {memory_address[23]}
+load net {/top/instruction[10]} -attr @name {instruction[10]} -attr @simnet 43 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[10]} -pin /top/processor {instruction[10]}
+load net {/top/instruction[2]} -attr @name {instruction[2]} -attr @simnet 35 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[2]} -pin /top/processor {instruction[2]}
+load net {/top/debug_trap_cause[22]} -attr @name {debug_trap_cause[22]} -attr @simnet 195 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[22]} -pin /top/processor {trap_cause[22]}
+load net {/top/memory_read_data[25]} -attr @name {memory_read_data[25]} -attr @simnet 162 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[25]} -pin /top/processor {memory_read_data[25]}
+load net {/top/memory_read_data[7]} -attr @name {memory_read_data[7]} -attr @simnet 144 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[7]} -pin /top/processor {memory_read_data[7]}
+load net {/top/memory_write_data[3]} -attr @name {memory_write_data[3]} -attr @simnet 105 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[3]} -pin /top/processor {memory_write_data[3]}
+load net {/top/debug_pc[15]} -attr @name {debug_pc[15]} -attr @simnet 16 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[15]} -pin /top/instruction_memory_inst {address[15]} -pin /top/processor {pc[15]}
+load net {/top/instruction[24]} -attr @name {instruction[24]} -attr @simnet 57 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[24]} -pin /top/processor {instruction[24]}
+load net {/top/debug_trap_cause[5]} -attr @name {debug_trap_cause[5]} -attr @simnet 178 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[5]} -pin /top/processor {trap_cause[5]}
+load net {/top/memory_write_data[19]} -attr @name {memory_write_data[19]} -attr @simnet 121 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[19]} -pin /top/processor {memory_write_data[19]}
+load net {/top/memory_address[10]} -attr @name {memory_address[10]} -attr @simnet 80 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[10]} -pin /top/processor {memory_address[10]}
+load net {/top/memory_write_data[23]} -attr @name {memory_write_data[23]} -attr @simnet 125 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[23]} -pin /top/processor {memory_write_data[23]}
+load net {/top/memory_address[9]} -attr @name {memory_address[9]} -attr @simnet 79 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[9]} -pin /top/processor {memory_address[9]}
+load net {/top/debug_pc[29]} -attr @name {debug_pc[29]} -attr @simnet 30 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[29]} -pin /top/instruction_memory_inst {address[29]} -pin /top/processor {pc[29]}
+load net /top/memory_misaligned -attr @name memory_misaligned -attr @simnet 169 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst misaligned_fault -pin /top/processor memory_misaligned
+load net {/top/memory_read_data[12]} -attr @name {memory_read_data[12]} -attr @simnet 149 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[12]} -pin /top/processor {memory_read_data[12]}
+load net {/top/debug_pc[4]} -attr @name {debug_pc[4]} -attr @simnet 5 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[4]} -pin /top/instruction_memory_inst {address[4]} -pin /top/processor {pc[4]}
+load net {/top/debug_trap_cause[19]} -attr @name {debug_trap_cause[19]} -attr @simnet 192 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[19]} -pin /top/processor {trap_cause[19]}
+load net /top/debug_trap -attr @name debug_trap -attr @simnet 172 -attr @attrvalue 1'hx -attr @attr 1'hx -port /top/debug_trap -pin /top/processor trap
+load net {/top/memory_address[24]} -attr @name {memory_address[24]} -attr @simnet 94 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[24]} -pin /top/processor {memory_address[24]}
+load net {/top/instruction[11]} -attr @name {instruction[11]} -attr @simnet 44 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[11]} -pin /top/processor {instruction[11]}
+load net {/top/instruction[3]} -attr @name {instruction[3]} -attr @simnet 36 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[3]} -pin /top/processor {instruction[3]}
+load net {/top/debug_trap_cause[23]} -attr @name {debug_trap_cause[23]} -attr @simnet 196 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[23]} -pin /top/processor {trap_cause[23]}
+load net {/top/memory_read_data[26]} -attr @name {memory_read_data[26]} -attr @simnet 163 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[26]} -pin /top/processor {memory_read_data[26]}
+load net {/top/memory_read_data[8]} -attr @name {memory_read_data[8]} -attr @simnet 145 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[8]} -pin /top/processor {memory_read_data[8]}
+load net {/top/memory_write_data[4]} -attr @name {memory_write_data[4]} -attr @simnet 106 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[4]} -pin /top/processor {memory_write_data[4]}
+load net {/top/memory_write_data[10]} -attr @name {memory_write_data[10]} -attr @simnet 112 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[10]} -pin /top/processor {memory_write_data[10]}
+load net {/top/debug_pc[16]} -attr @name {debug_pc[16]} -attr @simnet 17 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[16]} -pin /top/instruction_memory_inst {address[16]} -pin /top/processor {pc[16]}
+load net {/top/instruction[25]} -attr @name {instruction[25]} -attr @simnet 58 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[25]} -pin /top/processor {instruction[25]}
+load net {/top/debug_trap_cause[6]} -attr @name {debug_trap_cause[6]} -attr @simnet 179 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[6]} -pin /top/processor {trap_cause[6]}
+load net {/top/memory_read_data[30]} -attr @name {memory_read_data[30]} -attr @simnet 167 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[30]} -pin /top/processor {memory_read_data[30]}
+load net {/top/memory_address[0]} -attr @name {memory_address[0]} -attr @simnet 70 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[0]} -pin /top/processor {memory_address[0]}
+load net {/top/debug_pc[20]} -attr @name {debug_pc[20]} -attr @simnet 21 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[20]} -pin /top/instruction_memory_inst {address[20]} -pin /top/processor {pc[20]}
+load net {/top/memory_address[11]} -attr @name {memory_address[11]} -attr @simnet 81 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[11]} -pin /top/processor {memory_address[11]}
+load net {/top/memory_write_data[24]} -attr @name {memory_write_data[24]} -attr @simnet 126 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[24]} -pin /top/processor {memory_write_data[24]}
+load net {/top/debug_trap_cause[10]} -attr @name {debug_trap_cause[10]} -attr @simnet 183 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[10]} -pin /top/processor {trap_cause[10]}
+load net {/top/memory_read_data[13]} -attr @name {memory_read_data[13]} -attr @simnet 150 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[13]} -pin /top/processor {memory_read_data[13]}
+load net {/top/debug_pc[5]} -attr @name {debug_pc[5]} -attr @simnet 6 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[5]} -pin /top/instruction_memory_inst {address[5]} -pin /top/processor {pc[5]}
+load net /top/memory_read -attr @name memory_read -attr @simnet 68 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst mem_read -pin /top/processor memory_read
+load net {/top/memory_address[25]} -attr @name {memory_address[25]} -attr @simnet 95 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[25]} -pin /top/processor {memory_address[25]}
+load net {/top/instruction[12]} -attr @name {instruction[12]} -attr @simnet 45 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[12]} -pin /top/processor {instruction[12]}
+load net {/top/instruction[4]} -attr @name {instruction[4]} -attr @simnet 37 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[4]} -pin /top/processor {instruction[4]}
+load net {/top/debug_trap_cause[24]} -attr @name {debug_trap_cause[24]} -attr @simnet 197 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[24]} -pin /top/processor {trap_cause[24]}
+load net {/top/memory_read_data[27]} -attr @name {memory_read_data[27]} -attr @simnet 164 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[27]} -pin /top/processor {memory_read_data[27]}
+load net {/top/memory_read_data[9]} -attr @name {memory_read_data[9]} -attr @simnet 146 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[9]} -pin /top/processor {memory_read_data[9]}
+load net {/top/memory_write_data[5]} -attr @name {memory_write_data[5]} -attr @simnet 107 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[5]} -pin /top/processor {memory_write_data[5]}
+load net {/top/memory_write_data[11]} -attr @name {memory_write_data[11]} -attr @simnet 113 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[11]} -pin /top/processor {memory_write_data[11]}
+load net {/top/debug_pc[17]} -attr @name {debug_pc[17]} -attr @simnet 18 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[17]} -pin /top/instruction_memory_inst {address[17]} -pin /top/processor {pc[17]}
+load net {/top/instruction[26]} -attr @name {instruction[26]} -attr @simnet 59 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[26]} -pin /top/processor {instruction[26]}
+load net {/top/debug_trap_cause[7]} -attr @name {debug_trap_cause[7]} -attr @simnet 180 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[7]} -pin /top/processor {trap_cause[7]}
+load net {/top/memory_read_data[31]} -attr @name {memory_read_data[31]} -attr @simnet 168 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[31]} -pin /top/processor {memory_read_data[31]}
+load net {/top/memory_address[1]} -attr @name {memory_address[1]} -attr @simnet 71 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[1]} -pin /top/processor {memory_address[1]}
+load net {/top/debug_pc[21]} -attr @name {debug_pc[21]} -attr @simnet 22 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[21]} -pin /top/instruction_memory_inst {address[21]} -pin /top/processor {pc[21]}
+load net {/top/instruction[30]} -attr @name {instruction[30]} -attr @simnet 63 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[30]} -pin /top/processor {instruction[30]}
+load net {/top/memory_address[12]} -attr @name {memory_address[12]} -attr @simnet 82 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[12]} -pin /top/processor {memory_address[12]}
+load net {/top/memory_write_data[25]} -attr @name {memory_write_data[25]} -attr @simnet 127 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[25]} -pin /top/processor {memory_write_data[25]}
+load net {/top/debug_trap_cause[11]} -attr @name {debug_trap_cause[11]} -attr @simnet 184 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[11]} -pin /top/processor {trap_cause[11]}
+load net {/top/memory_read_data[14]} -attr @name {memory_read_data[14]} -attr @simnet 151 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[14]} -pin /top/processor {memory_read_data[14]}
+load net {/top/debug_pc[6]} -attr @name {debug_pc[6]} -attr @simnet 7 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[6]} -pin /top/instruction_memory_inst {address[6]} -pin /top/processor {pc[6]}
+load net {/top/memory_address[26]} -attr @name {memory_address[26]} -attr @simnet 96 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[26]} -pin /top/processor {memory_address[26]}
+load net {/top/instruction[13]} -attr @name {instruction[13]} -attr @simnet 46 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[13]} -pin /top/processor {instruction[13]}
+load net {/top/instruction[5]} -attr @name {instruction[5]} -attr @simnet 38 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[5]} -pin /top/processor {instruction[5]}
+load net {/top/memory_read_data[0]} -attr @name {memory_read_data[0]} -attr @simnet 137 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[0]} -pin /top/processor {memory_read_data[0]}
+load net {/top/debug_trap_cause[25]} -attr @name {debug_trap_cause[25]} -attr @simnet 198 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[25]} -pin /top/processor {trap_cause[25]}
+load net {/top/memory_address[30]} -attr @name {memory_address[30]} -attr @simnet 100 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[30]} -pin /top/processor {memory_address[30]}
+load net {/top/memory_read_data[28]} -attr @name {memory_read_data[28]} -attr @simnet 165 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[28]} -pin /top/processor {memory_read_data[28]}
+load net {/top/memory_write_data[6]} -attr @name {memory_write_data[6]} -attr @simnet 108 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[6]} -pin /top/processor {memory_write_data[6]}
+load net {/top/memory_write_data[12]} -attr @name {memory_write_data[12]} -attr @simnet 114 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[12]} -pin /top/processor {memory_write_data[12]}
+load net {/top/debug_pc[18]} -attr @name {debug_pc[18]} -attr @simnet 19 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[18]} -pin /top/instruction_memory_inst {address[18]} -pin /top/processor {pc[18]}
+load net {/top/instruction[27]} -attr @name {instruction[27]} -attr @simnet 60 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[27]} -pin /top/processor {instruction[27]}
+load net {/top/debug_trap_cause[8]} -attr @name {debug_trap_cause[8]} -attr @simnet 181 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[8]} -pin /top/processor {trap_cause[8]}
+load net {/top/memory_address[2]} -attr @name {memory_address[2]} -attr @simnet 72 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[2]} -pin /top/processor {memory_address[2]}
+load net {/top/debug_pc[22]} -attr @name {debug_pc[22]} -attr @simnet 23 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[22]} -pin /top/instruction_memory_inst {address[22]} -pin /top/processor {pc[22]}
+load net {/top/instruction[31]} -attr @name {instruction[31]} -attr @simnet 64 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/instruction_memory_inst {instruction[31]} -pin /top/processor {instruction[31]}
+load net {/top/memory_address[13]} -attr @name {memory_address[13]} -attr @simnet 83 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {address[13]} -pin /top/processor {memory_address[13]}
+load net {/top/memory_write_data[26]} -attr @name {memory_write_data[26]} -attr @simnet 128 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[26]} -pin /top/processor {memory_write_data[26]}
+load net {/top/debug_trap_cause[12]} -attr @name {debug_trap_cause[12]} -attr @simnet 185 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_trap_cause[12]} -pin /top/processor {trap_cause[12]}
+load net {/top/memory_read_data[15]} -attr @name {memory_read_data[15]} -attr @simnet 152 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {read_data[15]} -pin /top/processor {memory_read_data[15]}
+load net {/top/memory_write_data[30]} -attr @name {memory_write_data[30]} -attr @simnet 132 -attr @attrvalue 1'hx -attr @attr 1'hx -pin /top/data_memory_inst {write_data[30]} -pin /top/processor {memory_write_data[30]}
+load net {/top/debug_pc[7]} -attr @name {debug_pc[7]} -attr @simnet 8 -attr @attrvalue 1'hx -attr @attr 1'hx -port {debug_pc[7]} -pin /top/instruction_memory_inst {address[7]} -pin /top/processor {pc[7]}
+greymode off
+show 1
+zoom 0.995389
+scrollpos 1 -46
+

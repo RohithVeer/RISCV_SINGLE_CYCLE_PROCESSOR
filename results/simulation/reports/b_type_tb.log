@@ -1,0 +1,32 @@
+# vsim work.b_type_tb 
+# Start time: 12:52:36 on Nov 13,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading work.b_type_tb(fast)
+# 
+#  --- RV32I B-TYPE BRANCH TEST --- 
+# ---------------------------------------
+# PASS: Source x1 | x1 = 0000000a
+# PASS: Source x2 | x2 = 0000000a
+# PASS: Source x3 | x3 = ffffffff
+# PASS: Source x4 | x4 = 00000001
+# PASS: BEQ taken | x10 = 00000000
+# PASS: BNE taken | x12 = 00000000
+# PASS: BLT taken | x14 = 00000000
+# PASS: BGE taken | x16 = 00000000
+# PASS: BLTU taken | x18 = 00000000
+# PASS: BGEU taken | x20 = 00000000
+# PASS: BEQ not taken | x11 = 00000001
+# PASS: BNE not taken | x13 = 00000001
+# PASS: BLT not taken | x15 = 00000001
+# PASS: BGE not taken | x17 = 00000001
+# PASS: BLTU not taken | x19 = 00000001
+# PASS: BGEU not taken | x21 = 00000001
+# PASS: Final PC = 000000a0
+# PASS: No processor trap
+# 
+# -------------------------------------------
+# B-TYPE TESTS PASSED
+# ** Note: $finish    : b_type_tb.v(178)
+#    Time: 506 ns  Iteration: 0  Instance: /b_type_tb
+# 1
+# Break at b_type_tb.v line 178

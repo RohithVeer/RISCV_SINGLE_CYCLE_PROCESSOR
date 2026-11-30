@@ -1,0 +1,22 @@
+# vsim work.j_u_type_tb 
+# Start time: 12:53:34 on Nov 13,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading work.j_u_type_tb(fast)
+# 
+#  --- RV32I J-TYPE AND U-TYPE TEST --- 
+# -------------------------------------------
+# PASS: LUI | x1 = 12345000
+# PASS: AUIPC | x2 = 00010004
+# PASS: ADDI setup | x3 = 00000005
+# PASS: JAL link address | x4 = 00000010
+# PASS: JAL skipped x5 | x5 = 00000000
+# PASS: JAL target x6 | x6 = 00000009
+# PASS: Final PC = 00000018
+# PASS: No processor trap
+# 
+# -------------------------------------------
+# J-TYPE AND U-TYPE TESTS PASSED
+# ** Note: $finish    : j_u_type.v(108)
+#    Time: 176 ns  Iteration: 0  Instance: /j_u_type_tb
+# 1
+# Break at j_u_type.v line 108

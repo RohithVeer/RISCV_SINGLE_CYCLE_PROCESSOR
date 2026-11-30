@@ -1,0 +1,8 @@
+ RV32I SINGLE-CYCLE REGRESSION SUMMARY
+-------------------------------------------------
+Total testbenches : 21
+Passed            : 21
+Failed            : 0
+Inconclusive      : 0
+
+FINAL RESULT: REGRESSION PASSED

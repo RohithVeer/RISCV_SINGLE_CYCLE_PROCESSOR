@@ -1,0 +1,71 @@
+# 0
+# Compiling RTL: alu.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:43 on Nov 13,2026
+# vlog -reportprogress 300 alu.v 
+# -- Compiling module alu
+# 
+# Top level modules:
+# 	alu
+# End time: 12:49:43 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling RTL: imm_gen.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:43 on Nov 13,2026
+# vlog -reportprogress 300 imm_gen.v 
+# -- Compiling module imm_gen
+# 
+# Top level modules:
+# 	imm_gen
+# End time: 12:49:43 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling RTL: register_file.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:44 on Nov 13,2026
+# vlog -reportprogress 300 register_file.v 
+# -- Compiling module register_file
+# 
+# Top level modules:
+# 	register_file
+# End time: 12:49:44 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling RTL: instruction_memory.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:44 on Nov 13,2026
+# vlog -reportprogress 300 instruction_memory.v 
+# -- Compiling module instruction_memory
+# 
+# Top level modules:
+# 	instruction_memory
+# End time: 12:49:44 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling RTL: data_memory.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:44 on Nov 13,2026
+# vlog -reportprogress 300 data_memory.v 
+# -- Compiling module data_memory
+# 
+# Top level modules:
+# 	data_memory
+# End time: 12:49:44 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling RTL: data_path.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:44 on Nov 13,2026
+# vlog -reportprogress 300 data_path.v 
+# -- Compiling module data_path
+# 
+# Top level modules:
+# 	data_path
+# End time: 12:49:44 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Compiling RTL: top.v
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 12:49:44 on Nov 13,2026
+# vlog -reportprogress 300 top.v 
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 12:49:44 on Nov 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
