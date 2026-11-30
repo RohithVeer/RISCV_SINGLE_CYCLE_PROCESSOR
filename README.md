@@ -70,6 +70,10 @@ The DUT is a modular 32-bit single-cycle processor based on the RV32I architectu
 
 ![RV32I Processor Architecture](Processor_Architecture.png)
 
+### Schematic 
+
+<img width="1188" height="438" alt="schematic" src="https://github.com/user-attachments/assets/01788edb-f14f-41de-a894-f84a15104d51" />
+
 ### RTL Modules
 
 | Module | Description |
@@ -369,7 +373,7 @@ RISCV_SINGLE_CYCLE_PROCESSOR/
 ## 13. References
 
 - [RISC-V International](https://riscv.org/)
-- [RISC-V ISA Specifications](https://docs.riscv.org/reference/isa/v20260120/unpriv/unpriv-index.html)
+- [RISC-V ISA Unprivileged Specifications](https://docs.riscv.org/reference/isa/v20260120/unpriv/unpriv-index.html)
 - [Yosys Open Synthesis Suite](https://yosyshq.readthedocs.io/)
 - QuestaSim – HDL Simulation and Verification
 - Windows Subsystem for Linux (WSL)
@@ -381,4 +385,4 @@ RISCV_SINGLE_CYCLE_PROCESSOR/
 This project was developed as part of my learning and practical exploration of processor architecture, RTL design, functional verification and synthesis.
 
 - [RISC-V International](https://riscv.org/)
-- [RISC-V ISA Specifications](https://docs.riscv.org/reference/isa/v20260120/unpriv/unpriv-index.html)
+- [RISC-V ISA Unprivileged Specifications](https://docs.riscv.org/reference/isa/v20260120/unpriv/unpriv-index.html)
